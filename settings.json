@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Edit",
+      "Bash(pnpm lint:*)",
+      "Bash(pnpm type-check:*)",
+      "Bash(pnpm test:*)",
+      "Bash(pnpm build-package)",
+      "Bash(cat :*)",
+      "Bash(ls :*)",
+      "Bash(grep :*)",
+      "Bash(find :*)",
+      "Bash(head :*)",
+      "Bash(tail :*)"
+    ],
+    "deny": [
+      "Bash(rm -rf :*)",
+      "Bash(git push :*)",
+      "Bash(pnpm publish :*)",
+      "Bash(npm publish :*)",
+      "Bash(chmod :*)",
+      "Bash(sudo :*)"
+    ],
+    "defaultMode": "default"
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "bash /Users/viet-nv/.claude/statusline-command.sh"
+  },
+  "alwaysThinkingEnabled": true,
+  "effortLevel": "high",
+  "skipWorkflowUsageWarning": true,
+  "editorMode": "vim",
+  "tui": "fullscreen"
+}

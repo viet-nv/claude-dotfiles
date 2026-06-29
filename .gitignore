@@ -1,0 +1,6 @@
+# claude/.gitignore equivalents — never commit these
+.credentials.json
+.claude.json
+statsig/
+projects/
+history.jsonl

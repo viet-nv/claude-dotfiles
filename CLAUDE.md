@@ -147,14 +147,16 @@ Every backend feature MUST follow Test-Driven Development:
 When using the 3-agent pipeline (`/implement-feature`):
 
 ### Agent Sequence for Backend Tasks (TDD):
+0. **Plan mode**: Scope the task, list affected files, get approval
 1. **senior-developer**: Write tests FIRST, then implement to pass them
-2. **senior-reviewer**: Review both tests and implementation
-3. **senior-tester**: Run full test suite, add missing edge cases
+3. **senior-reviewer**: Review both tests and implementation
+4. **senior-tester**: Run full test suite, add missing edge cases
 
 ### Agent Sequence for Frontend Tasks:
+0. **Plan mode**: Scope the task, list affected files, get approval
 1. **senior-developer**: Implement the feature
-2. **senior-reviewer**: Review code quality, accessibility, performance
-3. **senior-tester**: Write component/integration tests
+3. **senior-reviewer**: Review code quality, accessibility, performance
+4. **senior-tester**: Write component/integration tests
 
 ### Rules:
 - Developer agent MUST commit tests before implementation code
